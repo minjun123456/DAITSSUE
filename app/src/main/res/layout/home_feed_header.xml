@@ -1,0 +1,170 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp">
+
+    <TextView
+        android:id="@+id/homeTagline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="18dp"
+        android:text="세상의 이슈를, 한눈에."
+        android:textColor="@color/app_title"
+        android:textSize="19sp"
+        android:fontFamily="sans-serif-medium" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/openNewsSearch"
+        style="?attr/materialButtonOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        android:minHeight="56dp"
+        android:gravity="start|center_vertical"
+        android:paddingHorizontal="16dp"
+        android:text="궁금한 이슈를 검색해보세요."
+        android:textColor="@color/app_muted"
+        android:textSize="14sp"
+        app:cornerRadius="28dp"
+        app:icon="@drawable/feed_search"
+        app:iconGravity="start"
+        app:iconTint="?attr/daitssuePrimary"
+        app:backgroundTint="?attr/daitssueAccentSoft"
+        app:strokeColor="@color/app_border" />
+
+    <HorizontalScrollView
+        android:id="@+id/topicScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:paddingHorizontal="16dp"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/quickTopics"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <LinearLayout
+        android:id="@+id/myActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:gravity="center_vertical|start"
+        android:visibility="gone">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/viewMyInterests"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:paddingHorizontal="10dp"
+            android:text="내가 선택한 분야"
+            android:textAllCaps="false"
+            android:textSize="13sp"
+            android:textColor="?attr/daitssueAccentText"
+            app:backgroundTint="@color/app_surface"
+            app:cornerRadius="18dp"
+            app:icon="@drawable/nav_fields"
+            app:iconSize="18dp"
+            app:iconPadding="5dp"
+            app:iconTint="?attr/daitssueAccentText"
+            app:strokeColor="@color/app_border" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/featuredSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginHorizontal="16dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <FrameLayout
+            android:id="@+id/featuredFrame"
+            android:layout_width="match_parent"
+            android:layout_height="176dp">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/featuredPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/featuredIndicators"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:importantForAccessibility="yes" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:paddingHorizontal="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvTopTen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:drawableStart="@drawable/feed_top_rank"
+            android:drawablePadding="8dp"
+            android:text="분야별 TOP 10"
+            android:textColor="@color/app_title"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRefresh"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="새로고침"
+            android:textSize="12sp"
+            app:icon="@drawable/ic_feed_reload"
+            app:iconSize="18dp"
+            app:iconPadding="4dp"
+            app:iconTint="?attr/daitssuePrimary" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
+        android:paddingBottom="6dp"
+        android:textColor="@color/app_muted"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:textColor="@color/app_muted"
+        android:textSize="15sp"
+        android:visibility="gone" />
+</LinearLayout>

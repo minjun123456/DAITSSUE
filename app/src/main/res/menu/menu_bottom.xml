@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment" android:icon="@drawable/nav_home" android:title="홈" />
+    <item android:id="@+id/switchFeedMode" android:icon="@drawable/nav_community" android:title="커뮤니티로 전환" />
+    <item android:id="@+id/newsFields" android:icon="@drawable/nav_fields" android:title="분야 선택" />
+    <item android:id="@+id/settingsFragment" android:icon="@drawable/nav_profile" android:title="MY · 설정" />
+</menu>

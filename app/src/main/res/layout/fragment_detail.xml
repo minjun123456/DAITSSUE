@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"
+    android:orientation="vertical">
+    <ScrollView
+        android:id="@+id/detailScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="16dp">
+
+        <ImageView
+            android:id="@+id/detailPhoto"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:maxHeight="320dp"
+            android:layout_marginBottom="16dp"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:id="@+id/tvDetailCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="8dp"
+            android:textColor="?attr/daitssueAccentText"
+            android:textStyle="bold"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:fontFamily="sans-serif-medium"
+            android:breakStrategy="high_quality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/app_title"
+            android:textSize="25sp"
+            android:lineSpacingExtra="5dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvArticleCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/app_muted"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvDetailBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="이슈 내용을 불러오는 중..."
+            android:textColor="@color/app_text"
+            android:textSize="17sp"
+            android:lineSpacingExtra="6dp"
+            android:breakStrategy="high_quality" />
+
+        <TextView
+            android:id="@+id/tvMore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackground"
+            android:textColor="?attr/daitssueAccentText"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOpenOriginal"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            app:cornerRadius="16dp"
+            app:strokeColor="@color/app_border"
+            android:text="원문 더보기"
+            android:textColor="?attr/daitssueAccentText"
+            android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRetryArticle"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="본문 다시 불러오기"
+            android:textAllCaps="false"
+            android:textColor="?attr/daitssueAccentText"
+            android:visibility="gone" />
+        <LinearLayout
+            android:id="@+id/issueComments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical" />
+        <FrameLayout android:id="@+id/originalPreview" android:layout_width="match_parent"
+            android:layout_height="1dp" android:visibility="gone" />
+    </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:id="@+id/commentComposer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/app_surface"
+        android:visibility="gone"
+        android:orientation="vertical" />
+</LinearLayout>

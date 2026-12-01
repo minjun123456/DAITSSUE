@@ -1,0 +1,17 @@
+<resources>
+    <attr name="daitssuePrimary" format="color" />
+    <attr name="daitssueSecondary" format="color" />
+    <attr name="daitssueOnPrimary" format="color" />
+    <attr name="daitssueTint" format="color" />
+    <attr name="daitssueAccentSoft" format="color" />
+    <attr name="daitssueAccentText" format="color" />
+    <attr name="daitssueGradientStart" format="color" />
+    <attr name="daitssueGradientMid" format="color" />
+    <attr name="daitssueGradientEnd" format="color" />
+    <attr name="daitssueProfileStart" format="color" />
+    <attr name="daitssueProfileEnd" format="color" />
+    <attr name="daitssueProfileText" format="color" />
+    <attr name="daitssueProfileHint" format="color" />
+    <attr name="daitssueProfileButton" format="color" />
+    <attr name="daitssueOnProfileButton" format="color" />
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "205668309097",
+    "project_id": "project-daitsu",
+    "storage_bucket": "project-daitsu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205668309097:android:000969fef697f52ac82af8",
+        "android_client_info": {
+          "package_name": "com.lcw.daissue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsGfe0DG_WTw-al1abBcCpKo1XSkg40OY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205668309097:android:34e4371725f80f27c82af8",
+        "android_client_info": {
+          "package_name": "com.lcw.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsGfe0DG_WTw-al1abBcCpKo1XSkg40OY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

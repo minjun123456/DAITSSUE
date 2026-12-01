@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Daissue" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">?attr/daitssuePrimary</item>
+        <item name="colorPrimaryContainer">?attr/daitssueAccentSoft</item>
+        <item name="colorOnPrimaryContainer">?attr/daitssueAccentText</item>
+        <item name="colorSecondaryContainer">?attr/daitssueAccentSoft</item>
+        <item name="colorOnSecondaryContainer">?attr/daitssueAccentText</item>
+        <item name="colorTertiary">?attr/daitssuePrimary</item>
+        <item name="colorOnTertiary">?attr/daitssueOnPrimary</item>
+        <item name="colorTertiaryContainer">?attr/daitssueAccentSoft</item>
+        <item name="colorOnTertiaryContainer">?attr/daitssueAccentText</item>
+        <item name="colorSurfaceVariant">?attr/daitssueAccentSoft</item>
+        <item name="colorOnSurfaceVariant">@color/app_muted</item>
+        <item name="colorOnSurface">@color/app_title</item>
+        <item name="colorOutline">@color/app_muted</item>
+        <item name="colorOutlineVariant">@color/app_border</item>
+        <item name="colorOnPrimary">?attr/daitssueOnPrimary</item>
+        <item name="colorSecondary">?attr/daitssueSecondary</item>
+        <item name="colorSurface">@color/app_surface</item>
+        <item name="android:colorBackground">@color/app_bg</item>
+        <item name="android:statusBarColor">@color/app_bg</item>
+        <item name="android:navigationBarColor">@color/app_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">@font/nanum_gothic</item>
+        <item name="daitssuePrimary">@color/brand_primary</item>
+        <item name="daitssueSecondary">@color/brand_deep</item>
+        <item name="daitssueOnPrimary">@color/brand_on_primary</item>
+        <item name="daitssueTint">@color/brand_tint</item>
+        <item name="daitssueAccentSoft">@color/app_accent_soft</item>
+        <item name="daitssueAccentText">@color/app_accent_text</item>
+        <item name="daitssueGradientStart">@color/navy_gradient_start</item>
+        <item name="daitssueGradientMid">@color/navy_gradient_mid</item>
+        <item name="daitssueGradientEnd">@color/navy_gradient_end</item>
+        <item name="daitssueProfileStart">@color/navy_gradient_start</item>
+        <item name="daitssueProfileEnd">@color/navy_gradient_end</item>
+        <item name="daitssueProfileText">@color/navy_on_gradient</item>
+        <item name="daitssueProfileHint">@color/brand_tint</item>
+        <item name="daitssueProfileButton">@color/brand_tint</item>
+        <item name="daitssueOnProfileButton">@color/navy_on_tint</item>
+    </style>
+</resources>

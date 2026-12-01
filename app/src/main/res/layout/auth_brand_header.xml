@@ -1,0 +1,23 @@
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="뒤로"
+            android:src="@drawable/daitssue_back" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/feed_brand"
+            android:drawablePadding="6dp"
+            android:gravity="center_vertical"
+            android:text="DAITSSUE"
+            android:textColor="?attr/daitssueAccentText"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>

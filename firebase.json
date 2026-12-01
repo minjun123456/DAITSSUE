@@ -1,0 +1,32 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "daitssue-news-live",
+      "runtime": "python311",
+      "ignore": [
+        ".venv",
+        "venv",
+        "__pycache__",
+        ".git",
+        "*.pyc",
+        ".env.example"
+      ]
+    },
+    {
+      "source": "community_functions",
+      "codebase": "daitssue-community-live",
+      "runtime": "python311",
+      "ignore": [
+        "venv",
+        ".venv",
+        "__pycache__",
+        ".git",
+        "*.pyc"
+      ]
+    }
+  ],
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

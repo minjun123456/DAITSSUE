@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="brand_primary">#204B82</color>
+    <color name="brand_deep">#183358</color>
+    <color name="app_bg">#F5F8FC</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="app_title">#142640</color>
+    <color name="app_text">#2C3E56</color>
+    <color name="app_muted">#51657E</color>
+    <color name="app_border">#D7E2F0</color>
+    <color name="app_accent_soft">#E6EFFD</color>
+    <color name="app_accent_text">#204B82</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_tint">#AFD2FA</color>
+    <color name="navy_gradient_start">#244478</color>
+    <color name="navy_gradient_end">#111F3C</color>
+    <color name="navy_gradient_mid">#20406C</color>
+    <color name="navy_on_tint">#102C51</color>
+    <color name="navy_on_gradient">#E7F2FF</color>
+</resources>
